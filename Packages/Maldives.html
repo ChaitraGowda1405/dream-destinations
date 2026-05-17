@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maldives Package</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        const customer = localStorage.getItem("customerData");
+        if(!customer){
+            alert("Please Login First");
+            window.location.href = "../customer-login.html";
+        }
+    </script>
+</head>
+
+<body class="package-page">
+
+<header class="dashboard-header">
+    <h2>Dream Destinations</h2>
+    <a href="../customer.html" class="back-btn">Back</a>
+</header>
+
+<!-- HERO SECTION -->
+<section class="package-hero">
+
+    <img src="https://i.pinimg.com/1200x/db/6d/44/db6d443d966243b7b1115c08f36a031c.jpg">
+
+    <div class="package-overlay">
+    <h1>Maldives Paradise Retreat</h1>
+    <p>Enjoy crystal-clear beaches, water villas & luxury island living.</p>
+</div>
+</section>
+
+<!-- PACKAGE DETAILS -->
+<section class="package-main">
+
+    <div class="package-info">
+
+        <h2>Package Overview</h2>
+
+        <p>
+            Experience the tropical beauty of Maldives with luxury beach resorts,
+            private water villas, candlelight dinners, water sports, and breathtaking
+            ocean views designed for couples, families, and honeymoon travellers.
+        </p>
+
+        <!-- DETAILS GRID -->
+        <div class="details-grid">
+
+            <div class="detail-box">
+                <h3>🏨 Accommodation</h3>
+                <p>Beach Resort & Water Villa Stay</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🍽 Food Included</h3>
+                <p>Breakfast, Dinner & Seafood Buffet</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🚤 Activities</h3>
+                <p>Scuba Diving, Snorkeling & Island Cruise</p>
+            </div>
+
+             <div class="detail-box">
+                <h3>🚖 Transport</h3>
+                <p>Airport pickup & local transport included</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>📍 Places Covered</h3>
+                <p>Male City, Private Islands & Coral Beaches</p>
+            </div>
+        </div>
+
+        <section class="weather-section">
+
+    <h2>Climate & Travel Insights</h2>
+
+    <div class="weather-grid">
+
+        <div class="weather-card">
+            <i class="fa-solid fa-temperature-half"></i>
+            <h3>Current Weather</h3>
+            <p>29°C • Sunny & Tropical</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-calendar-days"></i>
+            <h3>Best Season</h3>
+            <p>November → April</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-wallet"></i>
+            <h3>Budget Period</h3>
+            <p>May → July</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-plane"></i>
+            <h3>Flight Duration</h3>
+            <p>4h from India</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-money-bill-wave"></i>
+            <h3>Currency & Budget</h3>
+            <p>Rufiyaa • ₹6k/day average</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-camera-retro"></i>
+            <h3>Instagram Spots</h3>
+            <p>Water Villas & Coral Beaches</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="crowd-section">
+
+    <h2>Tourist Crowd & Travel Prediction</h2>
+
+    <div class="crowd-grid">
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-users"></i>
+            </div>
+
+            <h3>Peak Season</h3>
+
+            <p>December → March</p>
+
+            <span>
+                International tourists visit Maldives heavily during tropical vacation season.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-water"></i>
+            </div>
+
+            <h3>Low Crowd Period</h3>
+
+            <p>May → July</p>
+
+            <span>
+                Resorts become quieter with more peaceful private beach experiences.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-wallet"></i>
+            </div>
+
+            <h3>Budget Friendly</h3>
+
+            <p>June</p>
+
+            <span>
+                Resort packages and water villa prices are comparatively lower.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-camera-retro"></i>
+            </div>
+
+            <h3>Best Photography</h3>
+
+            <p>January</p>
+
+            <span>
+                Crystal-clear skies and turquoise beaches create stunning travel photos.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-umbrella-beach"></i>
+            </div>
+
+            <h3>Resort Rush</h3>
+
+            <p>Christmas Season</p>
+
+            <span>
+                Premium resorts and beach villas are fully booked during festive periods.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-lightbulb"></i>
+            </div>
+
+            <h3>Travel Suggestion</h3>
+
+            <p>Best for Honeymoon</p>
+
+            <span>
+                Luxury villas, private beaches, and sunset cruises suit couples perfectly.
+            </span>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ITINERARY -->
+        <h2 class="section-space">Day-wise Itinerary</h2>
+
+        <div class="itinerary">
+
+            <div class="day-card">
+                <h3>Day 1</h3>
+                <p>Arrival & luxury resort check-in.</p>
+            </div>
+            
+            <div class="day-card">
+                <h3>Day 2</h3>
+                <p>Snorkeling & underwater adventures.</p>
+            </div>
+            
+            <div class="day-card">
+                <h3>Day 3</h3>
+                <p>Dolphin cruise & beach dinner.</p>
+            </div>
+            
+            <div class="day-card">
+                <h3>Day 4</h3>
+                <p>Island exploration & spa relaxation.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PRICING CARD -->
+    <div class="pricing-sidebar">
+
+    <h2>Package Pricing</h2>
+
+    <a href="../customer.html?destination=Maldives&package=Solo Traveller#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Solo Traveller</h3>
+            <p>₹95,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Maldives&package=Couple Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Couple Package</h3>
+            <p>₹1,80,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Maldives&package=Family Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Family Package</h3>
+            <p>₹3,20,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Maldives&package=Group Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Group Package</h3>
+            <p>₹6,50,000</p>
+        </div>
+    </a>
+
+</div>
+
+</section>
+
+<section class="packing-section">
+
+    <h2>Travel Essentials & Packing Guide</h2>
+
+    <div class="packing-grid">
+
+        <div class="packing-card">
+            <i class="fa-solid fa-person-swimming"></i>
+            <h3>Beach Wear</h3>
+            <p>Swimwear, flip-flops, sunglasses, breathable cotton outfits.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-sun"></i>
+            <h3>Sun Protection</h3>
+            <p>Sunscreen SPF 50+, hats, aloe vera gel & UV protection essentials.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-camera"></i>
+            <h3>Accessories</h3>
+            <p>Waterproof camera, power bank, snorkeling gear & beach bag.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-passport"></i>
+            <h3>Documents</h3>
+            <p>Passport, tickets, resort bookings & international cards.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="why-section">
+
+    <h2>Why Choose Dream Destinations for Maldives?</h2>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <h3>Private Water Villas</h3>
+            <p>Experience luxurious ocean-view villas with private pools.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Honeymoon Specialists</h3>
+            <p>Special romantic arrangements for couples & honeymoon trips.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Island Activities</h3>
+            <p>Snorkeling, scuba diving & sunset cruise experiences included.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Luxury Resort Dining</h3>
+            <p>International cuisines with premium beachside dining experience.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

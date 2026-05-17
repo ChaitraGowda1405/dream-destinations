@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Registration</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #310f49,
+    #321053,
+    rgb(58, 6, 59)
+    );
+
+}
+
+.register-container{
+
+    width:100%;
+
+    max-width:1150px;
+
+    height:500px;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,0.3);
+
+}
+
+.left-section{
+
+    width:50%;
+
+    background:
+    linear-gradient(
+    135deg,
+    #0f172a,
+    #54137a
+    );
+
+    color:white;
+
+    padding:60px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+}
+
+.left-section h1{
+
+    font-size:40px;
+
+    margin-bottom:20px;
+}
+
+.left-section p{
+
+    font-size:16px;
+
+    line-height:28px;
+
+    color:#dbeafe;
+}
+
+.right-section{
+
+    width:50%;
+
+    padding:40px 60px;
+
+    overflow-y:auto;
+}
+
+.right-section h2{
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+    color:#0f172a;
+}
+
+.sub-text{
+
+    color:gray;
+
+    margin-bottom:25px;
+}
+
+.input-box{
+
+    margin-bottom:18px;
+}
+
+.input-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+}
+
+.register-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#712fab;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    margin-top:10px;
+
+    margin-bottom:20px;
+}
+
+.register-btn:hover{
+
+    background:#1d4ed8;
+}
+
+.google-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    margin-bottom:20px;
+}
+
+.login-text{
+
+    text-align:center;
+
+    font-size:14px;
+}
+
+.login-text a{
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+    font-weight:600;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="register-container">
+
+<div class="left-section">
+
+<h1>Create Admin Account</h1>
+
+<p>
+Register securely to manage
+the travel booking platform,
+customers and transactions.
+</p>
+
+</div>
+
+<div class="right-section">
+
+<h2>Admin Registration</h2>
+
+<p class="sub-text">
+Create your admin account
+</p>
+
+<form onsubmit="registerAdmin(event)">
+
+<div class="input-box">
+
+<input
+type="text"
+id="name"
+placeholder="Full Name"
+required>
+
+</div>
+
+<div class="input-box">
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+required>
+
+</div>
+
+<div class="input-box">
+
+<input
+type="tel"
+id="mobile"
+placeholder="Mobile Number"
+required>
+
+</div>
+
+<div class="input-box">
+
+<input
+type="password"
+id="password"
+placeholder="Password"
+required>
+
+</div>
+
+<div class="input-box">
+
+<input
+type="password"
+id="confirmPassword"
+placeholder="Confirm Password"
+required>
+
+</div>
+
+<button
+type="submit"
+class="register-btn">
+
+Create Account
+
+</button>
+
+<p class="login-text">
+
+Already have an account?
+
+<a href="admin-login.html">
+
+Sign In
+
+</a>
+
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+<script>
+
+async function registerAdmin(event){
+
+    event.preventDefault();
+
+    const name =
+    document.getElementById("name").value;
+
+    const email =
+    document.getElementById("email").value;
+
+    const mobile =
+    document.getElementById("mobile").value;
+
+    const password =
+    document.getElementById("password").value;
+
+    const confirmPassword =
+    document.getElementById("confirmPassword").value;
+
+    if(password !== confirmPassword){
+
+        alert(
+        "Passwords do not match"
+        );
+
+        return;
+    }
+
+    try{
+
+        const response =
+        await fetch(
+
+        "http://localhost:5000/api/register",
+
+        {
+
+            method:"POST",
+
+            headers:{
+                "Content-Type":
+                "application/json"
+            },
+
+            body:JSON.stringify({
+
+                name,
+                email,
+                mobile,
+                password,
+                role: "admin"
+
+            })
+
+        });
+
+        const data =
+        await response.json();
+
+        if(data.success){
+
+            alert(
+            "Admin Registration Successful"
+            );
+
+            window.location.href =
+            "admin-login.html";
+
+        }
+
+        else{
+
+            alert(data.message);
+
+        }
+
+    }
+
+    catch(error){
+
+        console.log(error);
+
+        alert(
+        "Server Error"
+        );
+
+    }
+
+}
+
+function googleSignup(){
+
+    alert(
+    "Google Signup Successful"
+    );
+
+    window.location.href =
+    "admin.html";
+
+}
+
+/* =========================
+   ADMIN REGISTER
+========================= */
+
+app.post(
+"/api/admin/register",
+async(req,res)=>{
+
+    try{
+
+        console.log(req.body);
+
+        const {
+            name,
+            email,
+            password
+        } = req.body;
+
+        const existingUser =
+        await User.findOne({email});
+
+        if(existingUser){
+
+            return res.json({
+
+                success:false,
+                message:"Email already exists"
+
+            });
+
+        }
+
+        const newAdmin =
+        new User({
+
+            name,
+            email,
+            password,
+            role:"admin"
+
+        });
+
+        await newAdmin.save();
+
+        res.json({
+
+            success:true,
+            message:"Admin Registered Successfully"
+
+        });
+
+    }
+
+    catch(error){
+
+        console.log(error);
+
+        res.status(500).json({
+
+            success:false,
+            message:"Server Error"
+
+        });
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

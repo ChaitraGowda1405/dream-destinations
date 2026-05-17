@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tokyo Package</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        const customer = localStorage.getItem("customerData");
+        if(!customer){
+            alert("Please Login First");
+            window.location.href = "../customer-login.html";
+        }
+    </script>
+</head>
+
+<body class="package-page">
+
+<header class="dashboard-header">
+    <h2>Dream Destinations</h2>
+    <a href="../customer.html" class="back-btn">Back</a>
+</header>
+
+<!-- HERO SECTION -->
+<section class="package-hero">
+
+    <img src="https://i.pinimg.com/1200x/f3/9d/6f/f39d6f85b413b11e01d783ba0f55b80d.jpg">
+
+    <div class="package-overlay">
+        <h1>Tokyo Future Experience</h1>
+        <p>Technology, culture & modern Japanese luxury combined.</p>
+    </div>
+
+</section>
+
+<!-- PACKAGE DETAILS -->
+<section class="package-main">
+
+    <div class="package-info">
+
+        <h2>Package Overview</h2>
+
+        <p>
+            Explore futuristic Tokyo with anime culture, luxury shopping,
+            traditional temples, advanced technology, and world-famous cuisine.
+        </p>
+
+        <!-- DETAILS GRID -->
+        <div class="details-grid">
+
+            <div class="detail-box">
+                <h3>🏨 Accommodation</h3>
+                <p>Premium City Hotel in Shinjuku</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🍽 Food Included</h3>
+                <p>Sushi Experience & Japanese Cuisine</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🚄 Activities</h3>
+                <p>Bullet Train Ride & Anime City Tour</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🚖 Transport</h3>
+                <p>Airport pickup & local transport included</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>📍 Places Covered</h3>
+                <p>Shibuya, Mount Fuji, Akihabara, Tokyo Tower</p>
+            </div>
+
+        </div>
+
+    <!-- WEATHER + BEST SEASON -->
+
+<section class="weather-section">
+
+    <h2>Climate & Travel Insights</h2>
+
+    <div class="weather-grid">
+
+        <div class="weather-card">
+            <i class="fa-solid fa-temperature-half"></i>
+            <h3>Current Weather</h3>
+            <p>14°C • Cool & Pleasant</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-calendar-days"></i>
+            <h3>Best Season</h3>
+            <p>March → April</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-wallet"></i>
+            <h3>Budget Period</h3>
+            <p>January → February</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-plane"></i>
+            <h3>Flight Duration</h3>
+            <p>8h 30m from India</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-money-bill-wave"></i>
+            <h3>Currency & Budget</h3>
+            <p>Japanese Yen • ₹7k/day average</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-camera-retro"></i>
+            <h3>Instagram Spots</h3>
+            <p>Shibuya Crossing & Mount Fuji Views</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="crowd-section">
+
+    <h2>Tourist Crowd & Travel Prediction</h2>
+
+    <div class="crowd-grid">
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-users"></i>
+            <h3>Peak Season</h3>
+            <p>March → April</p>
+            <span>
+                Cherry blossom season attracts huge
+                tourist crowds from around the world.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-leaf"></i>
+            <h3>Low Crowd Period</h3>
+            <p>January</p>
+            <span>
+                Less crowded attractions with smoother
+                travel experience.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-wallet"></i>
+            <h3>Budget Friendly</h3>
+            <p>September</p>
+            <span>
+                Hotel prices & flight fares become
+                comparatively affordable.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-camera-retro"></i>
+            <h3>Best Photography</h3>
+            <p>Cherry Blossom Time</p>
+            <span>
+                Stunning Sakura views make Tokyo
+                visually magical.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-torii-gate"></i>
+            <h3>Festival Rush</h3>
+            <p>Summer Matsuri</p>
+            <span>
+                Traditional Japanese festivals bring
+                vibrant nightlife & events.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>Travel Suggestion</h3>
+            <p>Best for Tech Lovers</p>
+            <span>
+                Perfect destination for anime,
+                gaming & technology enthusiasts.
+            </span>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ITINERARY -->
+        <h2 class="section-space">Day-wise Itinerary</h2>
+
+    <div class="itinerary">
+
+        <div class="day-card">
+            <h3>Day 1</h3>
+            <p>Arrival in Tokyo & Shibuya evening walk.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 2</h3>
+         <p>Tokyo Tower, temples & city sightseeing.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 3</h3>
+            <p>Anime city tour & Akihabara exploration.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 4</h3>
+            <p>Mount Fuji & bullet train experience.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 5</h3>
+            <p>Shopping, Japanese cuisine & departure.</p>
+        </div>
+
+</div>
+
+    </div>
+
+    <!-- PRICING CARD -->
+    <div class="pricing-sidebar">
+
+    <h2>Package Pricing</h2>
+
+    <a href="../customer.html?destination=Tokyo&package=Solo Traveller#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Solo Traveller</h3>
+            <p>₹1,10,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Tokyo&package=Couple Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Couple Package</h3>
+            <p>₹2,00,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Tokyo&package=Family Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Family Package</h3>
+            <p>₹3,70,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Tokyo&package=Group Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Group Package</h3>
+            <p>₹7,00,000</p>
+        </div>
+    </a>
+
+</div>
+</section>
+
+<section class="packing-section">
+
+    <h2>Travel Essentials & Packing Guide</h2>
+
+    <div class="packing-grid">
+
+        <div class="packing-card">
+            <i class="fa-solid fa-city"></i>
+            <h3>Urban Essentials</h3>
+            <p>Comfortable shoes, modern casual wear & backpacks.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-plug"></i>
+            <h3>Tech Accessories</h3>
+            <p>Universal adapters, chargers & portable Wi-Fi devices.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-passport"></i>
+            <h3>Documents</h3>
+            <p>Passport, visa documents & local travel passes.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-cloud-rain"></i>
+            <h3>Weather Essentials</h3>
+            <p>Umbrella, rain jackets & seasonal clothing.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="why-section">
+
+    <h2>Why Choose Dream Destinations for Tokyo?</h2>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <h3>Modern City Experiences</h3>
+            <p>Discover advanced technology & futuristic attractions.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Japanese Food Culture</h3>
+            <p>Enjoy authentic sushi, ramen & local dining experiences.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Efficient Travel Planning</h3>
+            <p>Smart itineraries covering Tokyo’s top attractions.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Safe & Comfortable Tours</h3>
+            <p>Well-managed transportation and secure travel experiences.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

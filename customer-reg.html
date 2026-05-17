@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Customer Registration
+</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#081e3c;
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+.container{
+
+    width:100%;
+    max-width:1400px;
+
+    min-height:95vh;
+
+    background:rgb(197, 193, 193);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    box-shadow:0 10px 40px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   LEFT PANEL
+========================= */
+
+.left-panel{
+
+    width:50%;
+
+    background:linear-gradient(
+    135deg,
+    #081b4b,
+    #17265b
+    );
+
+    color:white;
+
+    padding:70px 60px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.left-panel h1{
+
+    font-size:60px;
+    line-height:1.2;
+
+    margin-bottom:35px;
+}
+
+.left-panel p{
+
+    font-size:20px;
+    line-height:1.8;
+
+    color:#e8e8e8;
+
+    margin-bottom:50px;
+}
+
+.features{
+
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.feature-item{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+    font-size:20px;
+}
+
+.feature-item i{
+
+    color:#3ec8ff;
+
+    font-size:30px;
+}
+
+/* =========================
+   RIGHT PANEL
+========================= */
+
+.right-panel{
+
+    width:50%;
+
+    background:rgb(222, 214, 214);
+
+    padding:50px 60px;
+
+    overflow-y:auto;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.logo{
+
+    font-size:34px;
+    font-weight:700;
+
+    color:#081b4b;
+
+    margin-bottom:10px;
+}
+
+.sub-text{
+
+    color:#666;
+
+    margin-bottom:40px;
+
+    font-size:18px;
+}
+
+form{
+
+    width:100%;
+}
+
+.input-box{
+
+    width:100%;
+
+    position:relative;
+
+    margin-bottom:25px;
+}
+
+.input-box input{
+
+    width:100%;
+
+    padding:20px 20px 20px 60px;
+
+    border:1px solid #c1b2b2;
+
+    border-radius:18px;
+
+    outline:none;
+
+    font-size:18px;
+
+    transition:0.3s;
+}
+
+.input-box input:focus{
+
+    border-color:#1c305e;
+
+    box-shadow:
+    0 0 10px rgba(8, 43, 125, 0.2);
+}
+
+.input-box i{
+
+    position:absolute;
+
+    top:50%;
+    left:22px;
+
+    transform:translateY(-50%);
+
+    color:#666;
+
+    font-size:22px;
+}
+
+.register-btn{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#102556;
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.register-btn:hover{
+
+    background:#163fa8;
+}
+
+.divider{
+
+    text-align:center;
+
+    margin:30px 0;
+
+    color:#888;
+
+    position:relative;
+
+    font-size:18px;
+}
+
+.divider::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:40%;
+    height:1px;
+
+    background:#ddd;
+
+    left:0;
+    top:50%;
+}
+
+.divider::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:40%;
+    height:1px;
+
+    background:#ddd;
+
+    right:0;
+    top:50%;
+}
+
+.google-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    border:1px solid #ddd;
+
+    border-radius:18px;
+
+    background:white;
+
+    font-size:18px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+
+    transition:0.3s;
+}
+
+.google-btn:hover{
+
+    background:#f5f5f5;
+}
+
+.login-link{
+
+    margin-top:35px;
+
+    text-align:center;
+
+    font-size:18px;
+}
+
+.login-link a{
+
+    color:#2f66ea;
+
+    text-decoration:none;
+
+    font-weight:600;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1000px){
+
+    .container{
+
+        flex-direction:column;
+
+        height:auto;
+    }
+
+    .left-panel,
+    .right-panel{
+
+        width:100%;
+    }
+
+    .left-panel{
+
+        padding:50px 35px;
+    }
+
+    .right-panel{
+
+        padding:40px 30px;
+    }
+
+    .left-panel h1{
+
+        font-size:45px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+        <h1>
+        Start Your
+        Journey With Us
+        </h1>
+
+        <p>
+        Create your account to explore premium travel destinations,
+        secure bookings, safe payments, and personalized trips.
+        </p>
+
+        <div class="features">
+
+            <div class="feature-item">
+
+                <i class="fa-solid fa-plane"></i>
+
+                <span>
+                Worldwide Tour Packages
+                </span>
+
+            </div>
+
+            <div class="feature-item">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <span>
+                Secure Booking System
+                </span>
+
+            </div>
+
+            <div class="feature-item">
+
+                <i class="fa-solid fa-credit-card"></i>
+
+                <span>
+                Safe Payment Gateway
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+        <div class="logo">
+        Customer Registration
+        </div>
+
+        <div class="sub-text">
+        Register your customer account
+        </div>
+
+        <form id="registerForm">
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                type="text"
+                id="name"
+                placeholder="Full Name"
+                required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <input
+                type="text"
+                id="mobile"
+                placeholder="Mobile Number"
+                required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required>
+
+            </div>
+
+            <div class="input-box">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+                required>
+
+            </div>
+
+            <button
+            type="submit"
+            class="register-btn">
+
+            Create Account
+
+            </button>
+
+        </form>
+
+        <div class="login-link">
+
+            Already have an account?
+
+            <a href="customer-login.html">
+
+            Sign In
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+/* =========================
+   CUSTOMER REGISTRATION
+========================= */
+
+async function registerUser(event){
+
+    event.preventDefault();
+
+    const name =
+    document.getElementById("name").value;
+
+    const email =
+    document.getElementById("email").value;
+
+    const mobile =
+    document.getElementById("mobile").value;
+
+    const password =
+    document.getElementById("password").value;
+
+    const confirmPassword =
+    document.getElementById("confirmPassword").value;
+
+    // PASSWORD MATCH
+
+    if(password !== confirmPassword){
+
+        alert("Passwords do not match");
+
+        return;
+    }
+
+    // PASSWORD VALIDATION
+
+    if(password.length < 6){
+
+        alert(
+        "Password must contain at least 6 characters"
+        );
+
+        return;
+    }
+
+    try{
+
+        const response =
+        await fetch(
+
+        "http://localhost:5000/api/register",
+
+        {
+
+            method:"POST",
+
+            headers:{
+
+                "Content-Type":
+                "application/json"
+
+            },
+
+            body:JSON.stringify({
+
+                name,
+                email,
+                mobile,
+                password
+
+            })
+
+        });
+
+        const data =
+        await response.json();
+
+        // SUCCESS
+
+        if(data.success){
+
+            alert(
+            "Registration Successful"
+            );
+
+            // ROUTE TO LOGIN PAGE
+
+            window.location.href =
+            "customer-login.html";
+
+        }
+
+        else{
+
+            alert(data.message);
+
+        }
+
+    }
+
+    catch(error){
+
+        console.log(error);
+
+        alert(
+        "Server Error"
+        );
+
+    }
+
+}
+
+/* =========================
+   GOOGLE SIGN IN DEMO
+========================= */
+
+function googleSignup(){
+
+    alert(
+    "Google Authentication Successful"
+    );
+
+    // DEMO USER
+
+    const googleUser = {
+
+        name:"Google User",
+
+        email:"googleuser@gmail.com"
+
+    };
+
+    localStorage.setItem(
+
+    "customerData",
+
+    JSON.stringify(googleUser)
+
+    );
+
+    // DIRECT TO HOME PAGE
+
+    window.location.href =
+    "index.html";
+
+}
+
+</script>
+
+</body>
+</html>

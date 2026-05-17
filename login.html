@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Travel Login Portal</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+    font-family:Arial;
+}
+
+.container{
+    width:900px;
+    display:flex;
+    gap:40px;
+}
+
+.card{
+    flex:1;
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.card h2{
+    color:#0f172a;
+}
+
+.card p{
+    color:#555;
+    line-height:1.7;
+}
+
+.card button{
+    margin-top:20px;
+    padding:14px 30px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.card button:hover{
+    background:#1d4ed8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Customer Portal</h2>
+
+        <p>
+            Book dream destinations, manage trips,
+            track payments and enjoy secure travel services.
+        </p>
+
+        <button onclick="window.location.href='customer-login.html'">
+            Customer Login
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Admin Portal</h2>
+
+        <p>
+            Manage bookings, payments, customers,
+            packages and analytics securely.
+        </p>
+
+        <button onclick="window.location.href='admin-login.html'">
+            Admin Login
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Login</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+    135deg,
+    #561372,
+    #600876,
+    #334155
+    );
+
+}
+
+.login-container{
+
+    width:100%;
+
+    max-width:1100px;
+
+    height:650px;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,0.3);
+
+}
+
+.left-section{
+
+    width:50%;
+
+    background:
+    linear-gradient(
+    135deg,
+    #1f0f2a,
+    #6b1eaf
+    );
+
+    color:white;
+
+    padding:60px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.left-section h1{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+}
+
+.left-section p{
+
+    font-size:16px;
+
+    line-height:28px;
+
+    color:#dbeafe;
+}
+
+.right-section{
+
+    width:50%;
+
+    padding:60px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+}
+
+.right-section h2{
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+    color:#0f172a;
+}
+
+.sub-text{
+
+    color:gray;
+
+    margin-bottom:30px;
+}
+
+.input-box{
+
+    width:100%;
+
+    margin-bottom:20px;
+}
+
+.input-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    outline:none;
+}
+
+.options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+    font-size:14px;
+}
+
+.options a{
+
+    text-decoration:none;
+
+    color:#17326e;
+}
+
+.login-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0a2861;
+
+    color:white;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    margin-bottom:20px;
+}
+
+.login-btn:hover{
+
+    background:#3f1eab;
+}
+
+.google-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    background:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    margin-bottom:20px;
+}
+
+.signup-text{
+
+    text-align:center;
+
+    font-size:14px;
+}
+
+.signup-text a{
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+    font-weight:600;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<div class="left-section">
+
+<h1>Admin Portal</h1>
+
+<p>
+Secure administrator access to manage bookings,
+payments, customers, travel packages, and website operations.
+</p>
+
+<div class="features">
+
+           
+        </div>
+
+</div>
+
+<div class="right-section">
+
+<h2>Admin Login</h2>
+
+<p class="sub-text">
+Access your admin dashboard
+</p>
+
+<form onsubmit="adminLogin(event)">
+
+<div class="input-box">
+
+<input
+type="email"
+id="email"
+placeholder="Admin Email"
+required>
+
+</div>
+
+<div class="input-box">
+
+<input
+type="password"
+id="password"
+placeholder="Password"
+required>
+
+</div>
+
+<div class="options">
+
+<label>
+
+<input type="checkbox">
+
+Remember me
+
+</label>
+
+<a href="#">
+Forgot Password?
+</a>
+
+</div>
+
+<button
+type="submit"
+class="login-btn">
+
+Sign In
+
+</button>
+
+<p class="signup-text">
+
+Don't have an account?
+
+<a href="admin-reg.html">
+
+Sign Up
+
+</a>
+
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+<script>
+
+async function adminLogin(event){
+
+    event.preventDefault();
+
+    const email =
+    document.getElementById("email").value;
+
+    const password =
+    document.getElementById("password").value;
+
+    try{
+
+        const response =
+        await fetch(
+
+        "http://localhost:5000/api/login",
+
+        {
+
+            method:"POST",
+
+            headers:{
+                "Content-Type":
+                "application/json"
+            },
+
+            body:JSON.stringify({
+
+                email,
+                password,
+                role: "admin"
+
+            })
+
+        });
+
+        const data =
+        await response.json();
+
+        if(data.success){
+
+            localStorage.setItem(
+
+            "adminToken",
+            data.token
+
+            );
+
+            localStorage.setItem(
+
+            "adminData",
+
+            JSON.stringify(data.user)
+
+            );
+
+            alert("Login Successful");
+
+            window.location.href =
+            "admin.html";
+
+        }
+
+        else{
+
+            alert(data.message);
+
+        }
+
+    }
+
+    catch(error){
+
+        console.log(error);
+
+        alert("Server Error");
+
+    }
+
+}
+
+function googleLogin(){
+
+    alert(
+    "Google Login Successful"
+    );
+
+    window.location.href =
+    "admin.html";
+
+}
+
+</script>
+
+</body>
+</html>

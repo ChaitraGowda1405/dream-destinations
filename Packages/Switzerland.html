@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Switzerland Package</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        const customer = localStorage.getItem("customerData");
+        if(!customer){
+            alert("Please Login First");
+            window.location.href = "../customer-login.html";
+        }
+    </script>
+</head>
+
+<body class="package-page">
+
+<header class="dashboard-header">
+    <h2>Dream Destinations</h2>
+    <a href="../customer.html" class="back-btn">Back</a>
+</header>
+
+<!-- HERO SECTION -->
+<section class="package-hero">
+
+    <img src="https://i.pinimg.com/736x/5a/8e/23/5a8e234316e44e8c481cd6ba03844970.jpg">
+
+    <div class="package-overlay">
+    <h1>Switzerland Snow Escape</h1>
+    <p>Discover breathtaking Alps, scenic trains & luxury mountain resorts.</p>
+</section>
+
+<!-- PACKAGE DETAILS -->
+<section class="package-main">
+
+    <div class="package-info">
+
+        <h2>Package Overview</h2>
+
+        <p>
+            Experience the magical beauty of Switzerland with snow-covered mountains,
+            beautiful villages, premium train journeys, and unforgettable alpine adventures.
+        </p>
+
+        <!-- DETAILS GRID -->
+        <div class="details-grid">
+
+            <div class="detail-box">
+                <h3>🏨 Accommodation</h3>
+                <p>Luxury Mountain Resort & Alpine Stay</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🍽 Food Included</h3>
+                <p>Swiss Breakfast & Gourmet Dinner</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🚤 Activities</h3>
+                <p>Snow Activities, Glacier Tours, Cable Cars</p>
+            </div>
+
+             <div class="detail-box">
+                <h3>🚖 Transport</h3>
+                <p>Airport pickup & local transport included</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>📍 Places Covered</h3>
+                <p>Zurich, Interlaken, Jungfrau, Lucerne</p>
+            </div>
+        </div>
+
+<section class="weather-section">
+
+    <h2>Climate & Travel Insights</h2>
+
+    <div class="weather-grid">
+
+        <div class="weather-card">
+            <i class="fa-solid fa-temperature-half"></i>
+            <h3>Current Weather</h3>
+            <p>8°C • Snowy & Cold</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-calendar-days"></i>
+            <h3>Best Season</h3>
+            <p>November → February</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-wallet"></i>
+            <h3>Budget Period</h3>
+            <p>April → June</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-plane"></i>
+            <h3>Flight Duration</h3>
+            <p>9h 20m from India</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-money-bill-wave"></i>
+            <h3>Currency & Budget</h3>
+            <p>Swiss Franc • ₹10k/day</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-camera-retro"></i>
+            <h3>Instagram Spots</h3>
+            <p>Alps & Interlaken</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="crowd-section">
+
+    <h2>Tourist Crowd & Travel Prediction</h2>
+
+    <div class="crowd-grid">
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-users"></i>
+            </div>
+
+            <h3>Peak Season</h3>
+
+            <p>December → February</p>
+
+            <span>
+                Snow tourism and winter vacations make Switzerland extremely busy.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-tree"></i>
+            </div>
+
+            <h3>Low Crowd Period</h3>
+
+            <p>April → June</p>
+
+            <span>
+                Scenic beauty remains stunning with fewer tourists and peaceful surroundings.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-wallet"></i>
+            </div>
+
+            <h3>Budget Friendly</h3>
+
+            <p>May</p>
+
+            <span>
+                Hotel pricing and transportation costs are comparatively lower.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-camera"></i>
+            </div>
+
+            <h3>Best Photography</h3>
+
+            <p>January</p>
+
+            <span>
+                Snow-covered Alps and frozen lakes provide cinematic photography views.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-snowflake"></i>
+            </div>
+
+            <h3>Winter Rush</h3>
+
+            <p>December</p>
+
+            <span>
+                Ski resorts and mountain towns become fully packed during holidays.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <div class="crowd-icon">
+                <i class="fa-solid fa-lightbulb"></i>
+            </div>
+
+            <h3>Travel Suggestion</h3>
+
+            <p>Luxury Experience</p>
+
+            <span>
+                Perfect for honeymooners, luxury travelers, and scenic mountain lovers.
+            </span>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ITINERARY -->
+        <h2 class="section-space">Day-wise Itinerary</h2>
+
+        <div class="itinerary">
+
+    <div class="day-card">
+        <h3>Day 1</h3>
+        <p>Arrival in Zurich & luxury hotel check-in.</p>
+    </div>
+
+    <div class="day-card">
+        <h3>Day 2</h3>
+        <p>Lucerne city tour & scenic lake cruise.</p>
+    </div>
+
+    <div class="day-card">
+        <h3>Day 3</h3>
+        <p>Jungfrau mountain excursion & snow activities.</p>
+    </div>
+
+    <div class="day-card">
+        <h3>Day 4</h3>
+        <p>Interlaken sightseeing & adventure sports.</p>
+    </div>
+
+    <div class="day-card">
+        <h3>Day 5</h3>
+        <p>Glacier Express scenic train journey.</p>
+    </div>
+
+    <div class="day-card">
+        <h3>Day 6</h3>
+        <p>Shopping & Swiss chocolate experience.</p>
+    </div>
+
+    <div class="day-card">
+        <h3>Day 7</h3>
+        <p>Breakfast & departure.</p>
+    </div>
+
+        </div>
+
+    </div>
+
+    <!-- PRICING CARD -->
+   <div class="pricing-sidebar">
+
+    <h2>Package Pricing</h2>
+
+    <a href="../customer.html?destination=Switzerland&package=Solo Traveller#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Solo Traveller</h3>
+            <p>₹1,80,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Switzerland&package=Couple Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Couple Package</h3>
+            <p>₹3,20,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Switzerland&package=Family Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Family Package</h3>
+            <p>₹5,80,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Switzerland&package=Group Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Group Package</h3>
+            <p>₹10,50,000</p>
+        </div>
+    </a>
+
+</div>
+
+</section>
+
+<section class="packing-section">
+
+    <h2>Travel Essentials & Packing Guide</h2>
+
+    <div class="packing-grid">
+
+        <div class="packing-card">
+            <i class="fa-solid fa-mitten"></i>
+            <h3>Winter Clothing</h3>
+            <p>Heavy jackets, gloves, thermals, snow boots & woolen scarves.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-mountain"></i>
+            <h3>Adventure Gear</h3>
+            <p>Hiking shoes, waterproof bags & mountain travel essentials.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-passport"></i>
+            <h3>Documents</h3>
+            <p>Passport, Schengen Visa, insurance & rail pass documents.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-temperature-low"></i>
+            <h3>Weather Protection</h3>
+            <p>Moisturizers, lip balm & cold weather skincare essentials.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="why-section">
+
+    <h2>Why Choose Dream Destinations for Switzerland?</h2>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <h3>Scenic Mountain Tours</h3>
+            <p>Explore breathtaking Alps, snow mountains & scenic train rides.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Winter Adventure Activities</h3>
+            <p>Skiing, snowboarding & mountain excursions included.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Luxury Swiss Resorts</h3>
+            <p>Comfortable stays with panoramic mountain views.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Professional Travel Planning</h3>
+            <p>Well-organized itinerary for stress-free family vacations.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
+

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Italy Package</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        const customer = localStorage.getItem("customerData");
+        if(!customer){
+            alert("Please Login First");
+            window.location.href = "../customer-login.html";
+        }
+    </script>
+</head>
+
+<body class="package-page">
+
+<header class="dashboard-header">
+    <h2>Dream Destinations</h2>
+    <a href="../customer.html" class="back-btn">Back</a>
+</header>
+
+<!-- HERO SECTION -->
+<section class="package-hero">
+
+    <img src="https://i.pinimg.com/1200x/25/08/05/250805101645c2d42fa4ed56e48566a9.jpg">
+
+    <div class="package-overlay">
+        <h1>Italy Heritage Tour</h1>
+        <p>Explore history, romance & timeless Italian beauty.</p>
+    </div>
+
+</section>
+
+<!-- PACKAGE DETAILS -->
+<section class="package-main">
+
+    <div class="package-info">
+
+        <h2>Package Overview</h2>
+
+        <p>
+            Discover the elegance of Italy through ancient architecture,
+            romantic canals, luxury shopping, authentic cuisine, and iconic landmarks.
+        </p>
+
+        <!-- DETAILS GRID -->
+        <div class="details-grid">
+
+            <div class="detail-box">
+                <h3>🏨 Accommodation</h3>
+                <p>Luxury Boutique Hotel</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🍽 Food Included</h3>
+                <p>Italian Cuisine, Pizza & Wine Tasting</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🚖 Transport</h3>
+                <p>Airport pickup & local transport included</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>🚖 Activities</h3>
+                <p>Venice Gondola Ride & Rome City Tour</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>📍 Places Covered</h3>
+                <p>Rome, Venice, Milan, Colosseum, Vatican</p>
+            </div>
+
+        </div>
+
+        <section class="weather-section">
+
+    <h2>Climate & Travel Insights</h2>
+
+    <div class="weather-grid">
+
+        <div class="weather-card">
+            <i class="fa-solid fa-temperature-half"></i>
+            <h3>Current Weather</h3>
+            <p>16°C • Pleasant & Sunny</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-calendar-days"></i>
+            <h3>Best Season</h3>
+            <p>May → September</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-wallet"></i>
+            <h3>Budget Period</h3>
+            <p>January → February</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-plane"></i>
+            <h3>Flight Duration</h3>
+            <p>9h from India</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-money-bill-wave"></i>
+            <h3>Currency & Budget</h3>
+            <p>Euro • ₹7k/day average</p>
+        </div>
+
+        <div class="weather-card">
+            <i class="fa-solid fa-camera-retro"></i>
+            <h3>Instagram Spots</h3>
+            <p>Colosseum & Venice Canals</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="crowd-section">
+
+    <h2>Tourist Crowd & Travel Prediction</h2>
+
+    <div class="crowd-grid">
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-users"></i>
+            <h3>Peak Season</h3>
+            <p>May → September</p>
+            <span>
+                Italy receives heavy tourist traffic
+                during summer vacations.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-leaf"></i>
+            <h3>Low Crowd Period</h3>
+            <p>January → March</p>
+            <span>
+                Calm sightseeing experience with
+                shorter queues at attractions.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-wallet"></i>
+            <h3>Budget Friendly</h3>
+            <p>February</p>
+            <span>
+                Hotels and city tours become
+                comparatively economical.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-camera-retro"></i>
+            <h3>Best Photography</h3>
+            <p>Spring Season</p>
+            <span>
+                Venice canals & Rome architecture
+                look visually stunning.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-champagne-glasses"></i>
+            <h3>Festival Rush</h3>
+            <p>Venice Carnival</p>
+            <span>
+                Italy becomes lively with colorful
+                cultural celebrations.
+            </span>
+        </div>
+
+        <div class="crowd-card">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h3>Travel Suggestion</h3>
+            <p>Ideal for Couples</p>
+            <span>
+                Romantic cities & luxury dining
+                make Italy unforgettable.
+            </span>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- ITINERARY -->
+        <h2 class="section-space">Day-wise Itinerary</h2>
+
+        <div class="itinerary">
+
+             <div class="day-card">
+                <h3>Day 1</h3>
+                <p>Arrival in Rome & evening city exploration.</p>
+            </div>
+
+         <div class="day-card">
+            <h3>Day 2</h3>
+            <p>Colosseum, Vatican City & Roman landmarks tour.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 3</h3>
+            <p>Travel to Venice & gondola ride experience.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 4</h3>
+            <p>Milan shopping & luxury fashion tour.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 5</h3>
+            <p>Italian countryside & wine tasting experience.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 6</h3>
+            <p>Breakfast & return journey.</p>
+        </div>
+    </div>
+
+    </div>
+
+    <!-- PRICING CARD -->
+    <div class="pricing-sidebar">
+
+    <h2>Package Pricing</h2>
+
+    <a href="../customer.html?destination=Italy&package=Solo Traveller#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Solo Traveller</h3>
+            <p>₹1,40,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Italy&package=Couple Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Couple Package</h3>
+            <p>₹2,50,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Italy&package=Family Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Family Package</h3>
+            <p>₹4,60,000</p>
+        </div>
+    </a>
+
+    <a href="../customer.html?destination=Italy&package=Group Package#booking-section" class="price-link">
+        <div class="price-option">
+            <h3>Group Package</h3>
+            <p>₹8,80,000</p>
+        </div>
+    </a>
+
+</div>
+</section>
+
+<section class="packing-section">
+
+    <h2>Travel Essentials & Packing Guide</h2>
+
+    <div class="packing-grid">
+
+        <div class="packing-card">
+            <i class="fa-solid fa-shirt"></i>
+            <h3>Fashion Essentials</h3>
+            <p>Stylish outfits, comfortable sneakers & evening wear.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-camera-retro"></i>
+            <h3>Travel Accessories</h3>
+            <p>Camera, power bank & city exploration essentials.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-passport"></i>
+            <h3>Documents</h3>
+            <p>Passport, Schengen Visa & hotel reservations.</p>
+        </div>
+
+        <div class="packing-card">
+            <i class="fa-solid fa-cloud-sun"></i>
+            <h3>Climate Essentials</h3>
+            <p>Light jackets, sunglasses & summer-friendly clothing.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="why-section">
+
+    <h2>Why Choose Dream Destinations for Italy?</h2>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <h3>Historical City Tours</h3>
+            <p>Visit Rome, Venice & Florence with expert local guides.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Authentic Italian Cuisine</h3>
+            <p>Experience traditional Italian food & cultural dining.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Luxury European Stays</h3>
+            <p>Premium hotels near famous historical attractions.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Culture & Heritage Experience</h3>
+            <p>Explore Italy’s art, architecture & rich traditions.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
